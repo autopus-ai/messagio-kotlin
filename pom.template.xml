@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Static descriptor for the Maven Central publication; nothing reads it during a build. The
+     public repository release workflow signs the jars and uploads them with this POM. -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.messag</groupId>
+  <artifactId>messagio-kotlin</artifactId>
+  <version>@VERSION@</version>
+  <packaging>jar</packaging>
+  <name>Messagio Kotlin SDK</name>
+  <description>Suspend functions and data classes over the Messagio Java SDK.</description>
+  <url>https://github.com/autopus-ai/messagio-kotlin</url>
+  <organization>
+    <name>Messagio Inc.</name>
+    <url>https://messag.io</url>
+  </organization>
+  <licenses>
+    <license>
+      <name>Apache-2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Messagio</name>
+      <email>support@messag.io</email>
+      <organization>Messagio Inc.</organization>
+      <organizationUrl>https://messag.io</organizationUrl>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://github.com/autopus-ai/messagio-kotlin</url>
+    <connection>scm:git:https://github.com/autopus-ai/messagio-kotlin.git</connection>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>io.messag</groupId>
+      <artifactId>messagio-java</artifactId>
+      <version>@VERSION@</version>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-stdlib</artifactId>
+      <version>2.4.20</version>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlinx</groupId>
+      <artifactId>kotlinx-coroutines-core</artifactId>
+      <version>1.10.2</version>
+    </dependency>
+  </dependencies>
+</project>
